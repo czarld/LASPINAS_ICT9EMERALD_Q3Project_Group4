@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FMCA — Register</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topnav">
+    <div class="brand"><a href="index.html">FMCA</a></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="fare.html">Fare Matrix</a>
+      <a href="register.html">Create Account</a>
+    </nav>
+    <div class="actions"><a class="btn" href="fare.html">Fare Matrix</a></div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <div class="left">
+        <div class="avatar">👤</div>
+        <div style="margin-top:12px"><input type="file" id="avatarFile"></div>
+      </div>
+      <div class="right register-card">
+        <h2 style="text-align:center">REGISTRATION</h2>
+        <form id="registerForm">
+          <div class="form-row"><label>First Name</label><input id="firstName" type="text" required></div>
+          <div class="form-row"><label>Last Name</label><input id="lastName" type="text" required></div>
+          <div style="display:flex;gap:8px">
+            <div class="form-row" style="flex:0 0 80px"><label>Age</label><input id="age" type="number" min="1"></div>
+            <div class="form-row" style="flex:1"><label>Contact Number</label><input id="contact" type="text"></div>
+          </div>
+          <div class="form-row"><label>Email</label><input id="email" type="email" required></div>
+          <div class="form-row"><label>Enter your username</label><input id="username" type="text" required></div>
+          <div class="form-row"><label>Enter your password</label><input id="password" type="password" required></div>
+          <div style="text-align:right"><button class="submit-btn" type="submit">Create Account</button></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">Yza Santiago | 9-Emerald A.Y. 2026-2027</footer>
+  <script src="script.js"></script>
+</body>
+</html>

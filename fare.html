@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FMCA — Fare Matrix</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topnav">
+    <div class="brand"><a href="index.html">FMCA</a></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="fare.html">Fare Matrix</a>
+      <a href="register.html">Create Account</a>
+    </nav>
+    <div class="actions"><a class="btn" href="register.html">Create Account</a></div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <div class="left">
+        <div style="display:flex;gap:18px;align-items:flex-start">
+          <div class="map-placeholder" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5N9LR3CJTcq6GnNQ5N4n6q42D4rYRD4ZSJw&s')"></div>
+          <div style="flex:1">
+            <h2 style="text-align:center">FMCA Fare Matrix</h2>
+            <div class="form-row">
+              <label for="pickup">PICK-UP LOCATION:</label>
+              <select id="pickup"></select>
+            </div>
+            <div class="form-row">
+              <label for="dropoff">DROP-OFF LOCATION:</label>
+              <select id="dropoff"></select>
+            </div>
+            <div style="display:flex;gap:8px;align-items:center">
+              <button id="regularBtn" class="btn">Regular Fare</button>
+              <button id="discountBtn" class="btn ghost">Discounted Fare</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="right">
+        <div class="fare-box">
+          <h3>Fare:</h3>
+          <div class="amount" id="fareAmount">—</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">Marcus Araja | 9-Emerald A.Y. 2026-2027</footer>
+  <script src="script.js"></script>
+</body>
+</html>
